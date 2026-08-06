@@ -2,7 +2,8 @@
 
 basically the code is object detection, multi object tracking using rt-detr model and also include the bytetrack and opencv
 
-## Architecture
+
+## Architecture    
 
 ![RT-DETR Architecture](image%201.png)
 
